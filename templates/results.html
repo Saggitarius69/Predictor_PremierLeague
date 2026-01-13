@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results - Premier League Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Premier League Predictor</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/predict">Predict</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="card">
+                <div class="card-header">
+                    <h1 class="card-title">Prediction Results</h1>
+                    <p class="card-description">AI-powered match outcome prediction</p>
+                </div>
+
+                {% if result %}
+                <div class="result-card show">
+                    <div class="prediction-result">
+                        🎯 {{ result.prediction }}
+                    </div>
+                    
+                    <div class="confidence-display">
+                        <strong>Confidence: {{ "%.1f"|format(result.confidence) }}%</strong>
+                    </div>
+                    
+                    <div class="text-center mb-3">
+                        <p>Model Used: <strong>{{ result.model }}</strong></p>
+                        <p>Prediction Time: {{ result.timestamp }}</p>
+                    </div>
+
+                    <div class="probabilities">
+                        <div class="prob-item">
+                            <div class="prob-value">{{ "%.1f"|format(result.probabilities.home_win * 100) }}%</div>
+                            <div class="prob-label">Home Win</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: {{ result.probabilities.home_win * 100 }}%"></div>
+                            </div>
+                        </div>
+                        <div class="prob-item">
+                            <div class="prob-value">{{ "%.1f"|format(result.probabilities.draw * 100) }}%</div>
+                            <div class="prob-label">Draw</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: {{ result.probabilities.draw * 100 }}%"></div>
+                            </div>
+                        </div>
+                        <div class="prob-item">
+                            <div class="prob-value">{{ "%.1f"|format(result.probabilities.away_win * 100) }}%</div>
+                            <div class="prob-label">Away Win</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: {{ result.probabilities.away_win * 100 }}%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% if result.feature_importance %}
+                    <div class="feature-importance">
+                        <h4>Feature Importance (Random Forest)</h4>
+                        {% for feature, importance in result.feature_importance.items() %}
+                        <div class="feature-item">
+                            <span class="feature-name">{{ feature }}</span>
+                            <span class="feature-value">{{ "%.1f"|format(importance * 100) }}%</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+
+                    {% if result.warning %}
+                    <div class="alert alert-warning mt-4">
+                        <span>⚠️</span>
+                        <span>{{ result.warning }}</span>
+                    </div>
+                    {% endif %}
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="/predict" class="btn btn-primary">Make Another Prediction</a>
+                    <a href="/" class="btn btn-secondary">Back to Home</a>
+                </div>
+
+                {% else %}
+                <div class="alert alert-error">
+                    <span>❌</span>
+                    <span>No prediction results available. Please make a prediction first.</span>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <a href="/predict" class="btn btn-primary">Make a Prediction</a>
+                </div>
+                {% endif %}
+            </div>
+
+            {% if input_data %}
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Input Data</h2>
+                    <p class="card-description">Match statistics used for prediction</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.FTHG }}</div>
+                        <div class="stat-label">Home Goals</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.FTAG }}</div>
+                        <div class="stat-label">Away Goals</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.HS }}</div>
+                        <div class="stat-label">Home Shots</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.AS }}</div>
+                        <div class="stat-label">Away Shots</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.HST }}</div>
+                        <div class="stat-label">Home Shots on Target</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.AST }}</div>
+                        <div class="stat-label">Away Shots on Target</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.HC }}</div>
+                        <div class="stat-label">Home Corners</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">{{ input_data.AC }}</div>
+                        <div class="stat-label">Away Corners</div>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict</a>
+                <a href="/about">About</a>
+                <a href="/api/models">API</a>
+            </div>
+            <p>&copy; 2025 Premier League Match Predictor | Coursework Project</p>
+            <p>Student: Siddhartha Raj Thapa | London Metropolitan University</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

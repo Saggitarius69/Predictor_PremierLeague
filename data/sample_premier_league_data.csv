@@ -1,0 +1,601 @@
+Round,Date,Team 1,FT,Team 2
+30,Sat Sep 12 2020,Tottenham,1–0,West Brom
+35,Sun Sep 13 2020,Burnley,0–1,West Ham
+27,Sun Sep 13 2020,Wolves,1–2,Liverpool
+26,Sun Sep 13 2020,Brighton,1–1,Chelsea
+31,Sun Sep 13 2020,Burnley,2–0,Fulham
+27,Mon Sep 14 2020,Wolves,2–1,Burnley
+36,Mon Sep 14 2020,Tottenham,5–1,Fulham
+26,Tue Sep 15 2020,Manchester City,4–2,Leeds United
+9,Tue Sep 15 2020,Manchester City,3–0,West Brom
+19,Wed Sep 16 2020,Arsenal,0–2,Tottenham
+3,Thu Sep 17 2020,Sheffield Utd,0–3,Chelsea
+33,Thu Sep 17 2020,Tottenham,1–0,Crystal Palace
+31,Fri Sep 18 2020,Leeds United,1–0,Liverpool
+21,Fri Sep 18 2020,Newcastle Utd,1–1,Wolves
+10,Fri Sep 18 2020,Sheffield Utd,0–0,Manchester City
+2,Fri Sep 18 2020,West Ham,1–2,Leicester City
+36,Fri Sep 18 2020,Sheffield Utd,0–2,Manchester City
+19,Sat Sep 19 2020,Arsenal,1–0,Brighton
+22,Sat Sep 19 2020,Crystal Palace,4–0,Burnley
+2,Sat Sep 19 2020,Manchester Utd,2–1,Southampton
+35,Sat Sep 19 2020,Leeds United,2–0,Wolves
+33,Sun Sep 20 2020,Manchester Utd,0–2,Leeds United
+35,Sun Sep 20 2020,West Ham,2–1,Tottenham
+8,Sun Sep 20 2020,Tottenham,3–1,West Brom
+14,Mon Sep 21 2020,Wolves,0–1,Leicester City
+34,Mon Sep 21 2020,Liverpool,3–1,West Brom
+14,Mon Sep 21 2020,Leeds United,1–2,Brighton
+5,Mon Sep 21 2020,Manchester Utd,1–0,Brighton
+3,Mon Sep 21 2020,West Ham,2–3,Arsenal
+28,Tue Sep 22 2020,Chelsea,1–1,West Ham
+1,Tue Sep 22 2020,Tottenham,1–2,Manchester City
+3,Tue Sep 22 2020,Burnley,2–1,Manchester City
+5,Tue Sep 22 2020,Crystal Palace,2–0,Newcastle Utd
+11,Tue Sep 22 2020,Newcastle Utd,1–1,Southampton
+30,Wed Sep 23 2020,Leicester City,1–1,Tottenham
+12,Thu Sep 24 2020,Wolves,0–1,West Ham
+18,Thu Sep 24 2020,Arsenal,2–0,Leeds United
+19,Thu Sep 24 2020,Chelsea,2–2,Burnley
+2,Thu Sep 24 2020,Brighton,2–0,Sheffield Utd
+11,Thu Sep 24 2020,Everton,1–0,Wolves
+1,Fri Sep 25 2020,Aston Villa,6–3,West Ham
+24,Fri Sep 25 2020,Wolves,3–2,West Ham
+20,Fri Sep 25 2020,Brighton,4–0,West Ham
+18,Fri Sep 25 2020,Wolves,1–2,Newcastle Utd
+34,Sat Sep 26 2020,Newcastle Utd,1–1,Leicester City
+23,Sat Sep 26 2020,Tottenham,0–2,Manchester City
+16,Sat Sep 26 2020,Liverpool,5–0,Leicester City
+11,Sat Sep 26 2020,Everton,4–1,West Ham
+19,Sat Sep 26 2020,Brighton,4–1,Southampton
+35,Sat Sep 26 2020,Brighton,2–3,Manchester City
+25,Sun Sep 27 2020,Tottenham,3–0,West Brom
+31,Sun Sep 27 2020,West Ham,2–0,Burnley
+14,Sun Sep 27 2020,Crystal Palace,2–1,West Ham
+9,Mon Sep 28 2020,Wolves,4–4,Arsenal
+16,Mon Sep 28 2020,Leeds United,3–0,West Ham
+28,Mon Sep 28 2020,Everton,2–0,Sheffield Utd
+37,Tue Sep 29 2020,Newcastle Utd,2–1,Leicester City
+32,Tue Sep 29 2020,West Ham,2–2,Southampton
+13,Tue Sep 29 2020,Tottenham,1–3,Newcastle Utd
+7,Wed Sep 30 2020,Southampton,1–1,Aston Villa
+4,Fri Oct 02 2020,Chelsea,3–2,Manchester City
+21,Sat Oct 03 2020,Crystal Palace,0–1,Newcastle Utd
+20,Sat Oct 03 2020,Leicester City,3–0,Sheffield Utd
+19,Sat Oct 03 2020,Fulham,3–4,Southampton
+31,Sun Oct 04 2020,Newcastle Utd,1–2,West Ham
+17,Sun Oct 04 2020,Wolves,2–0,Sheffield Utd
+15,Sun Oct 04 2020,Newcastle Utd,1–1,Leicester City
+27,Mon Oct 05 2020,Burnley,0–0,Brighton
+30,Mon Oct 05 2020,Arsenal,0–3,West Brom
+37,Mon Oct 05 2020,West Brom,3–1,Crystal Palace
+6,Mon Oct 05 2020,West Brom,1–0,Manchester Utd
+35,Mon Oct 05 2020,Manchester City,4–2,Newcastle Utd
+31,Mon Oct 05 2020,Manchester Utd,0–2,West Ham
+35,Tue Oct 06 2020,Wolves,5–0,West Ham
+1,Wed Oct 07 2020,Brighton,0–2,Arsenal
+26,Wed Oct 07 2020,Southampton,2–2,Leeds United
+35,Wed Oct 07 2020,West Ham,0–1,Manchester City
+21,Thu Oct 08 2020,West Ham,2–0,Sheffield Utd
+33,Thu Oct 08 2020,Newcastle Utd,2–0,Brighton
+8,Fri Oct 09 2020,Manchester Utd,1–0,Brighton
+22,Fri Oct 09 2020,Leicester City,4–0,Arsenal
+20,Fri Oct 09 2020,Everton,4–0,Tottenham
+4,Fri Oct 09 2020,Burnley,0–3,Manchester Utd
+33,Fri Oct 09 2020,West Ham,3–2,Arsenal
+22,Sat Oct 10 2020,Fulham,3–2,Arsenal
+26,Sun Oct 11 2020,Fulham,1–1,Manchester City
+19,Sun Oct 11 2020,Burnley,0–0,West Ham
+1,Mon Oct 12 2020,Arsenal,0–2,Aston Villa
+8,Mon Oct 12 2020,Liverpool,1–0,Newcastle Utd
+6,Mon Oct 12 2020,Fulham,0–1,Everton
+37,Mon Oct 12 2020,Fulham,1–2,Everton
+26,Mon Oct 12 2020,Tottenham,2–1,Fulham
+25,Wed Oct 14 2020,West Brom,0–2,Leeds United
+36,Wed Oct 14 2020,West Ham,0–0,Fulham
+31,Thu Oct 15 2020,Aston Villa,0–0,Brighton
+36,Fri Oct 16 2020,Liverpool,3–2,Brighton
+8,Fri Oct 16 2020,Southampton,0–0,Arsenal
+6,Fri Oct 16 2020,Leeds United,2–1,Wolves
+24,Sat Oct 17 2020,Arsenal,3–1,Tottenham
+35,Sat Oct 17 2020,Aston Villa,1–0,West Brom
+24,Sun Oct 18 2020,Aston Villa,2–0,Everton
+15,Sun Oct 18 2020,Wolves,1–1,West Ham
+5,Mon Oct 19 2020,Arsenal,0–1,Manchester City
+38,Mon Oct 19 2020,Fulham,1–1,West Ham
+25,Tue Oct 20 2020,Brighton,0–3,Fulham
+31,Tue Oct 20 2020,Everton,1–0,West Brom
+25,Tue Oct 20 2020,Brighton,0–2,Chelsea
+30,Tue Oct 20 2020,West Ham,0–0,Liverpool
+14,Tue Oct 20 2020,Leicester City,3–0,Leeds United
+3,Wed Oct 21 2020,Crystal Palace,0–1,Sheffield Utd
+19,Thu Oct 22 2020,Manchester Utd,2–1,Burnley
+31,Thu Oct 22 2020,Arsenal,4–0,Newcastle Utd
+7,Thu Oct 22 2020,Leeds United,3–1,Arsenal
+13,Thu Oct 22 2020,Arsenal,2–1,Liverpool
+3,Fri Oct 23 2020,Fulham,2–2,Manchester Utd
+25,Fri Oct 23 2020,Fulham,0–1,Manchester City
+18,Sat Oct 24 2020,Everton,1–1,Newcastle Utd
+30,Sun Oct 25 2020,Manchester City,2–0,Liverpool
+34,Sun Oct 25 2020,Aston Villa,0–4,Manchester Utd
+9,Sun Oct 25 2020,Manchester City,2–2,Southampton
+27,Sun Oct 25 2020,Arsenal,1–0,Sheffield Utd
+36,Mon Oct 26 2020,Aston Villa,2–3,Arsenal
+26,Mon Oct 26 2020,Manchester City,3–1,Newcastle Utd
+6,Mon Oct 26 2020,Chelsea,0–0,Arsenal
+6,Mon Oct 26 2020,Southampton,1–1,Brighton
+22,Mon Oct 26 2020,Wolves,1–5,Brighton
+26,Mon Oct 26 2020,West Ham,3–1,Wolves
+26,Tue Oct 27 2020,Arsenal,4–2,Chelsea
+30,Tue Oct 27 2020,Newcastle Utd,1–1,Burnley
+32,Tue Oct 27 2020,West Brom,1–1,Leeds United
+33,Wed Oct 28 2020,Manchester City,2–1,Burnley
+9,Wed Oct 28 2020,Everton,0–0,Southampton
+29,Wed Oct 28 2020,Arsenal,1–4,Aston Villa
+27,Wed Oct 28 2020,Newcastle Utd,2–1,Crystal Palace
+21,Thu Oct 29 2020,Crystal Palace,2–3,Manchester Utd
+31,Thu Oct 29 2020,Sheffield Utd,1–0,Fulham
+22,Fri Oct 30 2020,Sheffield Utd,1–0,Manchester City
+17,Fri Oct 30 2020,Liverpool,0–1,Wolves
+9,Fri Oct 30 2020,Burnley,1–1,Manchester City
+24,Fri Oct 30 2020,Leicester City,1–2,Arsenal
+9,Fri Oct 30 2020,West Brom,1–4,Liverpool
+9,Sun Nov 01 2020,Fulham,2–2,Everton
+3,Mon Nov 02 2020,Southampton,2–0,Brighton
+5,Mon Nov 02 2020,Brighton,2–2,Manchester City
+8,Tue Nov 03 2020,Fulham,1–1,Sheffield Utd
+20,Tue Nov 03 2020,Crystal Palace,3–1,Leicester City
+29,Tue Nov 03 2020,Tottenham,3–2,Liverpool
+33,Wed Nov 04 2020,Wolves,0–0,Liverpool
+13,Wed Nov 04 2020,Southampton,0–2,Manchester Utd
+15,Wed Nov 04 2020,Aston Villa,2–2,Wolves
+27,Thu Nov 05 2020,Manchester City,5–0,West Brom
+9,Thu Nov 05 2020,Leicester City,3–1,Tottenham
+16,Thu Nov 05 2020,Manchester Utd,3–0,Leicester City
+35,Thu Nov 05 2020,Leicester City,0–1,Brighton
+25,Fri Nov 06 2020,Brighton,2–0,Southampton
+1,Fri Nov 06 2020,Chelsea,2–0,Leeds United
+35,Sat Nov 07 2020,Tottenham,1–0,Southampton
+31,Sun Nov 08 2020,Newcastle Utd,0–1,Leeds United
+7,Mon Nov 09 2020,Aston Villa,0–1,Fulham
+22,Mon Nov 09 2020,West Ham,3–0,Leeds United
+32,Mon Nov 09 2020,Crystal Palace,0–6,Manchester Utd
+18,Tue Nov 10 2020,Manchester Utd,1–1,West Ham
+3,Tue Nov 10 2020,Leicester City,4–2,Southampton
+15,Tue Nov 10 2020,West Ham,3–1,Southampton
+27,Tue Nov 10 2020,Aston Villa,1–2,Manchester City
+5,Wed Nov 11 2020,Sheffield Utd,0–1,Burnley
+27,Wed Nov 11 2020,Aston Villa,2–0,Crystal Palace
+32,Wed Nov 11 2020,Crystal Palace,0–4,Liverpool
+12,Wed Nov 11 2020,Crystal Palace,2–1,Newcastle Utd
+6,Wed Nov 11 2020,Fulham,0–1,Sheffield Utd
+32,Thu Nov 12 2020,Brighton,1–1,Sheffield Utd
+1,Fri Nov 13 2020,Manchester Utd,2–1,West Brom
+10,Fri Nov 13 2020,Aston Villa,0–0,Everton
+29,Fri Nov 13 2020,Everton,3–1,Tottenham
+4,Sun Nov 15 2020,Arsenal,5–0,Brighton
+15,Sun Nov 15 2020,Manchester City,1–0,Leeds United
+10,Sun Nov 15 2020,Manchester Utd,4–0,Aston Villa
+29,Sun Nov 15 2020,Sheffield Utd,2–0,Newcastle Utd
+3,Mon Nov 16 2020,Everton,3–3,West Ham
+21,Tue Nov 17 2020,Tottenham,3–1,Crystal Palace
+30,Tue Nov 17 2020,Sheffield Utd,0–1,Manchester City
+15,Wed Nov 18 2020,Sheffield Utd,0–0,Southampton
+12,Wed Nov 18 2020,Leeds United,1–2,Crystal Palace
+21,Thu Nov 19 2020,Brighton,1–1,Sheffield Utd
+8,Thu Nov 19 2020,Leeds United,0–1,Wolves
+33,Thu Nov 19 2020,Chelsea,3–2,Liverpool
+1,Fri Nov 20 2020,Leeds United,1–2,Fulham
+20,Sat Nov 21 2020,Aston Villa,1–2,Liverpool
+32,Sat Nov 21 2020,Sheffield Utd,1–2,Everton
+6,Sat Nov 21 2020,Leicester City,1–2,Crystal Palace
+30,Sun Nov 22 2020,Tottenham,4–1,Manchester City
+36,Sun Nov 22 2020,Manchester Utd,0–3,Liverpool
+7,Mon Nov 23 2020,Tottenham,2–2,Leeds United
+27,Mon Nov 23 2020,Tottenham,1–2,Aston Villa
+18,Mon Nov 23 2020,Brighton,1–1,Leeds United
+14,Mon Nov 23 2020,Arsenal,0–1,Burnley
+34,Tue Nov 24 2020,Crystal Palace,1–3,Newcastle Utd
+13,Tue Nov 24 2020,West Brom,2–3,Newcastle Utd
+24,Tue Nov 24 2020,Brighton,0–2,Liverpool
+30,Wed Nov 25 2020,Manchester Utd,2–0,Aston Villa
+9,Thu Nov 26 2020,Chelsea,3–3,Tottenham
+5,Thu Nov 26 2020,West Brom,2–1,Leeds United
+36,Thu Nov 26 2020,Tottenham,3–1,Manchester Utd
+23,Thu Nov 26 2020,Arsenal,2–1,Everton
+37,Fri Nov 27 2020,Leicester City,2–1,Tottenham
+6,Fri Nov 27 2020,Wolves,3–1,Everton
+25,Fri Nov 27 2020,Newcastle Utd,3–2,Leicester City
+17,Sun Nov 29 2020,Sheffield Utd,0–0,Aston Villa
+21,Mon Nov 30 2020,Brighton,2–3,Everton
+21,Mon Nov 30 2020,Chelsea,1–5,Manchester City
+18,Tue Dec 01 2020,Liverpool,2–2,Wolves
+30,Tue Dec 01 2020,Newcastle Utd,2–1,West Ham
+11,Tue Dec 01 2020,Liverpool,4–3,Tottenham
+34,Wed Dec 02 2020,Sheffield Utd,0–2,Fulham
+11,Wed Dec 02 2020,Leeds United,1–1,Leicester City
+5,Wed Dec 02 2020,Sheffield Utd,0–1,West Ham
+21,Wed Dec 02 2020,Sheffield Utd,1–2,Liverpool
+23,Wed Dec 02 2020,Wolves,1–3,Manchester Utd
+36,Wed Dec 02 2020,Tottenham,4–2,Leicester City
+4,Wed Dec 02 2020,Manchester Utd,1–1,Arsenal
+30,Thu Dec 03 2020,Fulham,1–1,Manchester Utd
+10,Thu Dec 03 2020,Sheffield Utd,2–3,Leicester City
+20,Thu Dec 03 2020,Manchester Utd,2–1,Crystal Palace
+22,Thu Dec 03 2020,Newcastle Utd,0–0,Sheffield Utd
+20,Fri Dec 04 2020,Southampton,1–5,Crystal Palace
+3,Fri Dec 04 2020,Leeds United,1–2,Arsenal
+11,Fri Dec 04 2020,Liverpool,2–0,Manchester Utd
+13,Sat Dec 05 2020,Sheffield Utd,0–3,Manchester City
+35,Sun Dec 06 2020,Southampton,3–3,Tottenham
+24,Mon Dec 07 2020,West Ham,1–1,Burnley
+8,Tue Dec 08 2020,Wolves,1–3,Chelsea
+8,Tue Dec 08 2020,Everton,3–3,Liverpool
+15,Wed Dec 09 2020,Brighton,0–1,Everton
+10,Wed Dec 09 2020,Leicester City,2–0,Burnley
+9,Wed Dec 09 2020,Wolves,1–0,Newcastle Utd
+3,Thu Dec 10 2020,West Brom,2–2,Manchester Utd
+19,Thu Dec 10 2020,Arsenal,2–0,Sheffield Utd
+34,Thu Dec 10 2020,Wolves,2–2,Manchester Utd
+11,Thu Dec 10 2020,Newcastle Utd,3–1,Liverpool
+38,Thu Dec 10 2020,Crystal Palace,1–0,Brighton
+7,Fri Dec 11 2020,Wolves,3–1,Everton
+9,Fri Dec 11 2020,Brighton,2–0,Manchester City
+22,Fri Dec 11 2020,Tottenham,1–1,Manchester City
+16,Fri Dec 11 2020,Tottenham,3–1,Chelsea
+1,Sat Dec 12 2020,Leeds United,2–1,Burnley
+10,Sat Dec 12 2020,Leicester City,1–1,Crystal Palace
+18,Sat Dec 12 2020,Brighton,2–0,Arsenal
+26,Sat Dec 12 2020,West Brom,1–1,Aston Villa
+2,Sun Dec 13 2020,Aston Villa,0–2,Newcastle Utd
+15,Mon Dec 14 2020,Aston Villa,1–0,Tottenham
+17,Mon Dec 14 2020,Aston Villa,0–0,West Ham
+15,Mon Dec 14 2020,Manchester Utd,2–0,Fulham
+19,Tue Dec 15 2020,Arsenal,3–0,Wolves
+26,Tue Dec 15 2020,Liverpool,3–2,Fulham
+35,Tue Dec 15 2020,Brighton,2–0,Everton
+6,Wed Dec 16 2020,Tottenham,0–1,West Ham
+21,Wed Dec 16 2020,Brighton,1–1,Arsenal
+1,Thu Dec 17 2020,Burnley,0–0,Aston Villa
+17,Thu Dec 17 2020,Southampton,0–1,West Brom
+3,Fri Dec 18 2020,Manchester City,0–3,Sheffield Utd
+19,Sat Dec 19 2020,Everton,2–0,Liverpool
+27,Sat Dec 19 2020,Leicester City,2–0,Tottenham
+36,Mon Dec 21 2020,Manchester Utd,0–1,Tottenham
+15,Mon Dec 21 2020,Brighton,6–2,Newcastle Utd
+21,Wed Dec 23 2020,Wolves,3–1,West Ham
+28,Thu Dec 24 2020,Sheffield Utd,1–0,Burnley
+24,Fri Dec 25 2020,Liverpool,4–1,West Brom
+19,Sun Dec 27 2020,Chelsea,2–1,Newcastle Utd
+21,Sun Dec 27 2020,Arsenal,1–1,Brighton
+31,Sun Dec 27 2020,Brighton,1–2,Everton
+24,Sun Dec 27 2020,Newcastle Utd,1–0,Everton
+12,Mon Dec 28 2020,Tottenham,1–2,Leeds United
+28,Mon Dec 28 2020,Leeds United,1–1,Burnley
+4,Mon Dec 28 2020,Manchester City,1–1,Crystal Palace
+4,Tue Dec 29 2020,West Brom,1–1,Sheffield Utd
+6,Tue Dec 29 2020,Liverpool,1–2,Southampton
+20,Tue Dec 29 2020,West Brom,1–0,West Ham
+27,Tue Dec 29 2020,Everton,1–3,West Ham
+8,Wed Dec 30 2020,Liverpool,0–1,Everton
+35,Wed Dec 30 2020,Leeds United,1–1,Liverpool
+29,Wed Dec 30 2020,Newcastle Utd,1–1,Chelsea
+15,Wed Dec 30 2020,Leicester City,2–1,Crystal Palace
+31,Wed Dec 30 2020,Crystal Palace,1–0,Tottenham
+23,Thu Dec 31 2020,Liverpool,0–2,Brighton
+30,Thu Dec 31 2020,Everton,3–1,Burnley
+26,Thu Dec 31 2020,Everton,0–2,Crystal Palace
+4,Thu Dec 31 2020,Leicester City,1–1,Aston Villa
+29,Fri Jan 01 2021,Manchester Utd,5–3,Sheffield Utd
+6,Sun Jan 03 2021,West Ham,1–1,Manchester City
+21,Mon Jan 04 2021,Brighton,3–2,Everton
+38,Mon Jan 04 2021,Manchester Utd,3–0,Burnley
+25,Tue Jan 05 2021,Leeds United,2–3,West Brom
+24,Tue Jan 05 2021,Everton,1–1,Arsenal
+30,Wed Jan 06 2021,Southampton,0–1,Crystal Palace
+28,Wed Jan 06 2021,Liverpool,4–0,West Ham
+10,Wed Jan 06 2021,Southampton,1–0,Leicester City
+13,Wed Jan 06 2021,Manchester Utd,3–0,Burnley
+3,Thu Jan 07 2021,Chelsea,3–0,West Brom
+9,Fri Jan 08 2021,Crystal Palace,3–2,West Brom
+6,Fri Jan 08 2021,Liverpool,3–2,Everton
+1,Fri Jan 08 2021,Aston Villa,0–2,Newcastle Utd
+23,Fri Jan 08 2021,Fulham,0–2,Liverpool
+4,Sat Jan 09 2021,Tottenham,1–1,Aston Villa
+34,Sun Jan 10 2021,West Brom,2–0,Wolves
+14,Sun Jan 10 2021,West Ham,1–1,Leicester City
+31,Sun Jan 10 2021,Sheffield Utd,0–2,Crystal Palace
+17,Sun Jan 10 2021,West Brom,2–0,Crystal Palace
+4,Sun Jan 10 2021,West Brom,0–0,Liverpool
+32,Mon Jan 11 2021,Leeds United,2–2,Brighton
+37,Wed Jan 13 2021,Southampton,1–1,Leicester City
+4,Thu Jan 14 2021,Arsenal,4–3,Burnley
+22,Thu Jan 14 2021,Everton,1–0,West Brom
+10,Fri Jan 15 2021,Leeds United,1–1,Aston Villa
+8,Fri Jan 15 2021,Liverpool,2–1,Leicester City
+12,Sat Jan 16 2021,West Brom,2–1,Newcastle Utd
+23,Sat Jan 16 2021,Everton,5–0,Leeds United
+35,Sun Jan 17 2021,Wolves,0–3,Leicester City
+37,Sun Jan 17 2021,Crystal Palace,2–1,Liverpool
+20,Sun Jan 17 2021,Wolves,1–1,Brighton
+5,Mon Jan 18 2021,Burnley,2–2,Leeds United
+10,Mon Jan 18 2021,Southampton,3–0,Liverpool
+16,Mon Jan 18 2021,Sheffield Utd,1–3,Aston Villa
+7,Tue Jan 19 2021,Sheffield Utd,0–2,Leicester City
+29,Tue Jan 19 2021,Everton,0–4,Liverpool
+11,Wed Jan 20 2021,Leicester City,3–0,Manchester City
+12,Wed Jan 20 2021,Brighton,1–2,Leicester City
+3,Thu Jan 21 2021,West Brom,0–1,Tottenham
+5,Fri Jan 22 2021,Manchester City,4–1,Burnley
+13,Fri Jan 22 2021,Manchester Utd,2–1,Chelsea
+6,Fri Jan 22 2021,Brighton,1–0,Sheffield Utd
+16,Fri Jan 22 2021,Arsenal,5–0,Burnley
+37,Fri Jan 22 2021,West Brom,0–1,Everton
+9,Sat Jan 23 2021,Brighton,5–1,Fulham
+35,Sat Jan 23 2021,Fulham,1–2,Everton
+5,Sun Jan 24 2021,Crystal Palace,2–0,West Brom
+3,Sun Jan 24 2021,Brighton,6–0,Newcastle Utd
+6,Sun Jan 24 2021,Tottenham,3–2,Southampton
+10,Sun Jan 24 2021,Sheffield Utd,0–1,West Brom
+33,Mon Jan 25 2021,Manchester City,3–2,Liverpool
+18,Wed Jan 27 2021,Crystal Palace,3–3,Wolves
+25,Thu Jan 28 2021,Southampton,2–2,Fulham
+30,Fri Jan 29 2021,Leeds United,1–0,Manchester Utd
+13,Fri Jan 29 2021,Newcastle Utd,1–3,Everton
+22,Fri Jan 29 2021,Leicester City,0–0,Fulham
+10,Fri Jan 29 2021,Newcastle Utd,2–4,Manchester City
+34,Sat Jan 30 2021,Crystal Palace,2–1,Burnley
+12,Mon Feb 01 2021,Wolves,2–1,Newcastle Utd
+2,Mon Feb 01 2021,Tottenham,1–1,Sheffield Utd
+9,Mon Feb 01 2021,Burnley,1–1,Manchester Utd
+16,Mon Feb 01 2021,Leeds United,0–1,Burnley
+30,Mon Feb 01 2021,West Ham,1–1,Burnley
+36,Mon Feb 01 2021,Arsenal,1–0,Sheffield Utd
+22,Mon Feb 01 2021,Southampton,1–2,Crystal Palace
+16,Tue Feb 02 2021,Wolves,3–1,Burnley
+32,Tue Feb 02 2021,Fulham,6–0,Manchester Utd
+15,Tue Feb 02 2021,Southampton,0–1,Leeds United
+13,Tue Feb 02 2021,Wolves,0–1,West Brom
+12,Wed Feb 03 2021,Manchester Utd,1–0,Sheffield Utd
+10,Wed Feb 03 2021,Wolves,2–0,Manchester Utd
+14,Wed Feb 03 2021,Manchester City,0–2,Leeds United
+29,Thu Feb 04 2021,Sheffield Utd,2–0,Southampton
+35,Thu Feb 04 2021,Chelsea,2–6,Tottenham
+38,Thu Feb 04 2021,Arsenal,4–1,West Ham
+28,Thu Feb 04 2021,Burnley,3–1,Brighton
+15,Fri Feb 05 2021,Leicester City,4–2,Manchester Utd
+24,Fri Feb 05 2021,Manchester City,1–1,Newcastle Utd
+10,Fri Feb 05 2021,Liverpool,1–1,Sheffield Utd
+5,Sat Feb 06 2021,Arsenal,5–2,Leeds United
+1,Sat Feb 06 2021,Liverpool,4–0,Arsenal
+6,Sat Feb 06 2021,Aston Villa,0–2,West Brom
+4,Mon Feb 08 2021,Crystal Palace,2–1,Arsenal
+4,Mon Feb 08 2021,West Ham,1–2,Liverpool
+3,Tue Feb 09 2021,Sheffield Utd,1–3,Chelsea
+18,Wed Feb 10 2021,Burnley,1–2,Sheffield Utd
+20,Wed Feb 10 2021,Arsenal,3–1,Wolves
+21,Wed Feb 10 2021,Leeds United,3–0,Sheffield Utd
+14,Thu Feb 11 2021,Fulham,2–1,Leicester City
+28,Thu Feb 11 2021,Burnley,1–2,West Ham
+3,Thu Feb 11 2021,Liverpool,3–1,West Brom
+16,Thu Feb 11 2021,Fulham,0–1,Everton
+22,Fri Feb 12 2021,Crystal Palace,1–0,West Brom
+25,Fri Feb 12 2021,Brighton,1–1,Tottenham
+11,Sat Feb 13 2021,Chelsea,2–1,Wolves
+24,Sat Feb 13 2021,Newcastle Utd,2–0,Manchester Utd
+12,Sat Feb 13 2021,Southampton,0–0,Crystal Palace
+18,Sat Feb 13 2021,Aston Villa,5–0,Tottenham
+29,Sun Feb 14 2021,Wolves,1–0,West Ham
+33,Sun Feb 14 2021,Wolves,0–2,Chelsea
+36,Sun Feb 14 2021,Arsenal,5–3,Aston Villa
+21,Mon Feb 15 2021,Wolves,2–0,West Ham
+25,Mon Feb 15 2021,Tottenham,3–0,Brighton
+26,Wed Feb 17 2021,West Brom,0–2,Sheffield Utd
+17,Wed Feb 17 2021,Burnley,1–1,Fulham
+23,Wed Feb 17 2021,Newcastle Utd,3–0,Fulham
+25,Thu Feb 18 2021,Sheffield Utd,1–1,Tottenham
+10,Thu Feb 18 2021,Brighton,2–0,Everton
+16,Fri Feb 19 2021,Sheffield Utd,0–0,Newcastle Utd
+6,Fri Feb 19 2021,West Brom,3–2,Manchester City
+28,Fri Feb 19 2021,Liverpool,1–1,Manchester Utd
+8,Sat Feb 20 2021,Leicester City,3–1,Tottenham
+21,Sat Feb 20 2021,Sheffield Utd,2–1,West Ham
+28,Sat Feb 20 2021,Sheffield Utd,1–0,West Brom
+18,Mon Feb 22 2021,Wolves,3–1,Tottenham
+13,Mon Feb 22 2021,Wolves,0–3,Chelsea
+24,Mon Feb 22 2021,Tottenham,3–0,Newcastle Utd
+29,Wed Feb 24 2021,Manchester Utd,1–0,Fulham
+28,Wed Feb 24 2021,Leicester City,0–1,Manchester Utd
+1,Wed Feb 24 2021,Manchester City,2–0,Wolves
+15,Thu Feb 25 2021,Everton,0–1,Aston Villa
+28,Thu Feb 25 2021,Manchester City,1–2,Liverpool
+27,Thu Feb 25 2021,Brighton,2–1,Leeds United
+3,Fri Feb 26 2021,Leeds United,1–0,Burnley
+15,Fri Feb 26 2021,Crystal Palace,2–0,Leeds United
+4,Fri Feb 26 2021,Manchester Utd,4–0,West Ham
+34,Sat Feb 27 2021,Aston Villa,0–2,Manchester City
+11,Sun Feb 28 2021,Manchester City,0–4,Crystal Palace
+5,Sun Feb 28 2021,Leeds United,3–3,Newcastle Utd
+16,Sun Feb 28 2021,West Brom,0–4,Southampton
+23,Sun Feb 28 2021,Southampton,1–0,West Brom
+2,Mon Mar 01 2021,Southampton,1–3,Arsenal
+30,Mon Mar 01 2021,Manchester Utd,2–1,Liverpool
+11,Tue Mar 02 2021,Leicester City,2–0,Brighton
+25,Wed Mar 03 2021,Manchester City,3–2,Manchester Utd
+30,Wed Mar 03 2021,Chelsea,2–1,Newcastle Utd
+24,Wed Mar 03 2021,Liverpool,3–1,Leicester City
+23,Wed Mar 03 2021,Tottenham,2–1,Burnley
+9,Wed Mar 03 2021,Sheffield Utd,2–1,Chelsea
+1,Thu Mar 04 2021,West Ham,1–0,Crystal Palace
+9,Thu Mar 04 2021,Brighton,4–0,West Ham
+3,Fri Mar 05 2021,West Ham,1–1,Newcastle Utd
+26,Fri Mar 05 2021,Sheffield Utd,1–1,Manchester Utd
+4,Sat Mar 06 2021,Chelsea,2–0,Burnley
+3,Sat Mar 06 2021,Crystal Palace,2–2,Chelsea
+22,Sat Mar 06 2021,Leicester City,1–0,Southampton
+26,Sun Mar 07 2021,Newcastle Utd,2–2,West Brom
+20,Sun Mar 07 2021,Liverpool,6–0,Wolves
+33,Mon Mar 08 2021,Manchester Utd,3–0,Leeds United
+19,Mon Mar 08 2021,Tottenham,3–0,Brighton
+10,Mon Mar 08 2021,Leicester City,3–3,Tottenham
+3,Mon Mar 08 2021,West Brom,1–1,Manchester City
+25,Tue Mar 09 2021,Manchester City,2–1,Arsenal
+10,Tue Mar 09 2021,Chelsea,2–2,Manchester City
+34,Wed Mar 10 2021,Burnley,2–0,Sheffield Utd
+19,Wed Mar 10 2021,Leicester City,2–0,Wolves
+37,Wed Mar 10 2021,Sheffield Utd,0–0,Crystal Palace
+10,Wed Mar 10 2021,Southampton,0–0,Leeds United
+29,Thu Mar 11 2021,Chelsea,2–0,West Brom
+11,Thu Mar 11 2021,Burnley,4–3,Manchester City
+13,Fri Mar 12 2021,Leicester City,1–0,West Brom
+9,Fri Mar 12 2021,Burnley,0–0,Fulham
+36,Fri Mar 12 2021,Everton,0–0,Newcastle Utd
+33,Fri Mar 12 2021,Sheffield Utd,1–2,Manchester Utd
+37,Fri Mar 12 2021,Fulham,1–1,Tottenham
+25,Sat Mar 13 2021,Tottenham,2–4,Manchester City
+35,Sat Mar 13 2021,Wolves,0–1,Newcastle Utd
+32,Sat Mar 13 2021,Newcastle Utd,1–0,Burnley
+20,Sun Mar 14 2021,Chelsea,2–0,West Brom
+32,Mon Mar 15 2021,Manchester City,1–1,Arsenal
+10,Mon Mar 15 2021,Sheffield Utd,2–2,Manchester Utd
+38,Tue Mar 16 2021,Fulham,0–1,Southampton
+18,Tue Mar 16 2021,Liverpool,0–0,Sheffield Utd
+22,Wed Mar 17 2021,Manchester Utd,2–1,Liverpool
+5,Thu Mar 18 2021,Brighton,3–3,Chelsea
+33,Fri Mar 19 2021,Sheffield Utd,1–2,Tottenham
+34,Fri Mar 19 2021,Leeds United,2–2,West Ham
+1,Fri Mar 19 2021,Aston Villa,2–1,Southampton
+26,Sat Mar 20 2021,Everton,3–2,Leeds United
+33,Sat Mar 20 2021,Wolves,2–0,West Brom
+28,Sun Mar 21 2021,Wolves,2–0,Southampton
+24,Sun Mar 21 2021,Manchester City,2–0,Leeds United
+10,Sun Mar 21 2021,Wolves,1–0,Leeds United
+12,Sun Mar 21 2021,Aston Villa,2–0,West Ham
+9,Sun Mar 21 2021,Southampton,0–1,Everton
+6,Tue Mar 23 2021,Everton,1–0,Southampton
+20,Tue Mar 23 2021,Sheffield Utd,1–0,Crystal Palace
+18,Tue Mar 23 2021,West Brom,1–1,Leicester City
+2,Wed Mar 24 2021,Chelsea,1–0,Arsenal
+34,Wed Mar 24 2021,West Ham,1–1,Manchester City
+32,Wed Mar 24 2021,Burnley,0–1,Fulham
+12,Fri Mar 26 2021,Aston Villa,1–3,Arsenal
+5,Fri Mar 26 2021,Crystal Palace,1–2,Wolves
+8,Fri Mar 26 2021,Wolves,2–0,Everton
+7,Sun Mar 28 2021,Burnley,0–0,Wolves
+34,Sun Mar 28 2021,Southampton,1–2,Wolves
+17,Sun Mar 28 2021,Tottenham,1–2,West Ham
+21,Sun Mar 28 2021,Leeds United,3–1,Newcastle Utd
+1,Mon Mar 29 2021,Brighton,1–2,Manchester City
+9,Mon Mar 29 2021,Leicester City,2–1,Burnley
+12,Mon Mar 29 2021,West Brom,1–1,West Ham
+25,Mon Mar 29 2021,Chelsea,2–1,Newcastle Utd
+36,Tue Mar 30 2021,Leeds United,5–2,Fulham
+10,Tue Mar 30 2021,Arsenal,4–1,Brighton
+36,Wed Mar 31 2021,Tottenham,1–1,Brighton
+33,Wed Mar 31 2021,Brighton,0–0,Chelsea
+4,Wed Mar 31 2021,Aston Villa,1–1,West Brom
+14,Wed Mar 31 2021,Crystal Palace,1–1,West Ham
+31,Fri Apr 02 2021,Chelsea,2–1,Aston Villa
+14,Fri Apr 02 2021,Leicester City,4–0,Manchester Utd
+20,Sun Apr 04 2021,Leeds United,1–0,Manchester City
+13,Mon Apr 05 2021,Manchester Utd,1–2,Chelsea
+27,Mon Apr 05 2021,Crystal Palace,1–1,Arsenal
+34,Tue Apr 06 2021,West Brom,0–2,Leicester City
+28,Tue Apr 06 2021,Fulham,0–0,Southampton
+13,Wed Apr 07 2021,Fulham,0–2,Arsenal
+26,Wed Apr 07 2021,Everton,0–2,Manchester City
+20,Wed Apr 07 2021,Brighton,2–0,Liverpool
+7,Wed Apr 07 2021,Newcastle Utd,2–2,Aston Villa
+35,Thu Apr 08 2021,Everton,0–0,West Ham
+7,Thu Apr 08 2021,Aston Villa,1–1,Tottenham
+26,Thu Apr 08 2021,Newcastle Utd,1–2,Leicester City
+26,Thu Apr 08 2021,Wolves,0–0,West Ham
+1,Fri Apr 09 2021,Everton,3–1,Wolves
+19,Sun Apr 11 2021,Fulham,1–2,Southampton
+6,Sun Apr 11 2021,Southampton,2–0,Sheffield Utd
+36,Sun Apr 11 2021,Leeds United,1–1,Liverpool
+17,Mon Apr 12 2021,Chelsea,6–0,West Brom
+1,Tue Apr 13 2021,West Brom,1–3,Aston Villa
+16,Tue Apr 13 2021,Fulham,1–1,Everton
+34,Tue Apr 13 2021,West Brom,2–1,Chelsea
+23,Tue Apr 13 2021,Leicester City,2–1,Sheffield Utd
+38,Tue Apr 13 2021,Fulham,2–0,West Brom
+22,Wed Apr 14 2021,Aston Villa,1–0,Wolves
+15,Wed Apr 14 2021,Chelsea,2–1,Brighton
+28,Thu Apr 15 2021,Brighton,2–1,Chelsea
+30,Thu Apr 15 2021,West Ham,1–0,Aston Villa
+9,Thu Apr 15 2021,West Ham,3–0,Crystal Palace
+17,Thu Apr 15 2021,Crystal Palace,0–0,Burnley
+10,Fri Apr 16 2021,Manchester Utd,1–4,Everton
+23,Sat Apr 17 2021,Arsenal,2–0,Sheffield Utd
+7,Sat Apr 17 2021,Wolves,1–0,Southampton
+5,Sat Apr 17 2021,Liverpool,3–2,Brighton
+32,Sat Apr 17 2021,Brighton,3–2,Aston Villa
+37,Mon Apr 19 2021,Leeds United,1–1,Manchester Utd
+28,Mon Apr 19 2021,Aston Villa,1–2,Manchester City
+36,Mon Apr 19 2021,Chelsea,1–1,Liverpool
+7,Tue Apr 20 2021,Arsenal,4–0,West Brom
+16,Tue Apr 20 2021,Arsenal,4–2,Liverpool
+5,Wed Apr 21 2021,Leicester City,1–0,Southampton
+14,Wed Apr 21 2021,Sheffield Utd,3–5,Leicester City
+25,Thu Apr 22 2021,Wolves,2–1,Tottenham
+30,Thu Apr 22 2021,Liverpool,3–0,Burnley
+31,Fri Apr 23 2021,Leicester City,1–2,Newcastle Utd
+4,Fri Apr 23 2021,Brighton,2–0,Leicester City
+35,Fri Apr 23 2021,Crystal Palace,2–1,West Ham
+27,Fri Apr 23 2021,Burnley,2–0,Sheffield Utd
+30,Sat Apr 24 2021,Everton,2–3,Tottenham
+29,Sat Apr 24 2021,West Brom,0–1,Aston Villa
+32,Sun Apr 25 2021,Manchester Utd,2–2,Arsenal
+35,Sun Apr 25 2021,Tottenham,1–1,Newcastle Utd
+19,Mon Apr 26 2021,Southampton,0–1,Manchester City
+37,Tue Apr 27 2021,Wolves,2–0,Arsenal
+17,Wed Apr 28 2021,Newcastle Utd,0–0,Fulham
+7,Wed Apr 28 2021,Arsenal,4–2,Manchester Utd
+1,Wed Apr 28 2021,Brighton,1–0,Wolves
+7,Wed Apr 28 2021,Chelsea,1–0,Everton
+10,Wed Apr 28 2021,West Brom,1–2,Aston Villa
+35,Thu Apr 29 2021,Aston Villa,3–1,Manchester Utd
+1,Thu Apr 29 2021,Arsenal,2–3,Manchester City
+24,Sat May 01 2021,Liverpool,1–0,Tottenham
+29,Sun May 02 2021,West Brom,2–2,Leicester City
+38,Mon May 03 2021,Fulham,2–0,Brighton
+7,Mon May 03 2021,Burnley,1–0,Leeds United
+26,Mon May 03 2021,Brighton,2–1,Burnley
+33,Tue May 04 2021,Southampton,1–3,Leicester City
+15,Tue May 04 2021,Arsenal,2–2,West Ham
+34,Wed May 05 2021,Chelsea,3–1,Crystal Palace
+4,Wed May 05 2021,Sheffield Utd,1–1,Fulham
+27,Thu May 06 2021,Liverpool,2–1,Leicester City
+25,Thu May 06 2021,Aston Villa,1–2,Manchester City
+27,Thu May 06 2021,Manchester Utd,1–0,Fulham
+23,Fri May 07 2021,Manchester City,5–0,Newcastle Utd
+3,Fri May 07 2021,Brighton,2–1,Wolves
+16,Sat May 08 2021,Sheffield Utd,2–0,West Brom
+31,Sun May 09 2021,Brighton,0–1,Leeds United
+24,Sun May 09 2021,Manchester City,6–1,Southampton
+37,Sun May 09 2021,Leeds United,1–3,West Brom
+2,Mon May 10 2021,Leicester City,6–1,West Ham
+34,Mon May 10 2021,Newcastle Utd,3–1,Arsenal
+17,Tue May 11 2021,Fulham,0–1,Newcastle Utd
+28,Wed May 12 2021,Tottenham,2–3,Brighton
+30,Wed May 12 2021,Fulham,1–0,West Brom
+17,Wed May 12 2021,Liverpool,3–3,Manchester City
+8,Thu May 13 2021,Wolves,0–2,Sheffield Utd
+1,Fri May 14 2021,Everton,2–2,Chelsea
+6,Sun May 16 2021,Leicester City,1–1,Manchester Utd
+33,Mon May 17 2021,West Brom,0–0,Aston Villa
+34,Mon May 17 2021,Leicester City,3–2,Arsenal
+36,Tue May 18 2021,Aston Villa,1–1,West Ham
+8,Tue May 18 2021,Leicester City,3–0,West Brom
+20,Tue May 18 2021,Southampton,1–1,Brighton
+10,Wed May 19 2021,Sheffield Utd,1–0,Burnley
+12,Wed May 19 2021,Manchester City,5–1,West Ham
+19,Thu May 20 2021,Liverpool,4–0,Sheffield Utd
+4,Thu May 20 2021,Chelsea,5–1,Aston Villa
+28,Fri May 21 2021,Crystal Palace,1–1,West Ham
+21,Sat May 22 2021,Liverpool,1–2,Leicester City
+24,Sat May 22 2021,West Brom,0–4,Southampton
+30,Sat May 22 2021,Tottenham,2–0,West Brom
+4,Sat May 22 2021,Leicester City,2–2,Everton
+5,Sun May 23 2021,Tottenham,4–1,West Brom

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier League Match Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Premier League Predictor</a>
+            <ul class="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/predict">Predict</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <h1>Premier League Match Predictor</h1>
+            <p class="subtitle">AI-powered predictions using Machine Learning algorithms</p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🎯 Accurate</h3>
+                    <p>Multiple ML models trained on historical data</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Fast</h3>
+                    <p>Get instant predictions in seconds</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📊 Data-Driven</h3>
+                    <p>Based on comprehensive match statistics</p>
+                </div>
+            </div>
+
+            <a href="/predict" class="btn btn-primary btn-large">Start Predicting →</a>
+
+            <div style="margin-top: 3rem; opacity: 0.8;">
+                <p><strong>Algorithms Used:</strong></p>
+                <p>Logistic Regression | Support Vector Machine | Random Forest</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict</a>
+                <a href="/about">About</a>
+                <a href="/api/models">API</a>
+            </div>
+            <p>&copy; 2025 Premier League Match Predictor | Coursework Project</p>
+            <p>Student: Siddhartha Raj Thapa | London Metropolitan University</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

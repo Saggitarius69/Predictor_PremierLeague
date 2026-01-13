@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Premier League Match Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Premier League Predictor</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/predict">Predict</a></li>
+                <li><a href="/about" class="active">About</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <!-- Project Overview -->
+            <div class="card">
+                <div class="card-header">
+                    <h1 class="card-title">About Premier League Match Predictor</h1>
+                    <p class="card-description">AI-powered football match outcome prediction system</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <div>
+                        <h3>🎯 Project Overview</h3>
+                        <p>This application uses machine learning algorithms to predict Premier League match outcomes based on historical match statistics and team performance data. The system implements three different classification algorithms and provides both web-based and API interfaces for making predictions.</p>
+                        
+                        <h3>🔬 Academic Context</h3>
+                        <p><strong>Student:</strong> Siddhartha Raj Thapa<br>
+                        <strong>Institution:</strong> London Metropolitan University<br>
+                        <strong>Year:</strong> 2025</p>
+                    </div>
+                    
+                    <div>
+                        <h3>🤖 Machine Learning Models</h3>
+                        <div class="model-info">
+                            <div class="model-card">
+                                <h4>Random Forest</h4>
+                                <p>Ensemble method combining multiple decision trees. Generally provides the highest accuracy and includes feature importance analysis.</p>
+                            </div>
+                            <div class="model-card">
+                                <h4>Logistic Regression</h4>
+                                <p>Linear classification model that's fast and interpretable. Provides good baseline performance with clear probability estimates.</p>
+                            </div>
+                            <div class="model-card">
+                                <h4>Support Vector Machine</h4>
+                                <p>SVM with RBF kernel for handling complex decision boundaries. Effective for non-linear classification problems.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Details -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Technical Implementation</h2>
+                    <p class="card-description">System architecture and technologies used</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <div>
+                        <h3>🛠️ Technologies</h3>
+                        <ul>
+                            <li><strong>Python 3.8+</strong> - Core programming language</li>
+                            <li><strong>Flask</strong> - Web framework</li>
+                            <li><strong>scikit-learn</strong> - Machine learning library</li>
+                            <li><strong>pandas</strong> - Data manipulation</li>
+                            <li><strong>numpy</strong> - Numerical computing</li>
+                            <li><strong>matplotlib/seaborn</strong> - Data visualization</li>
+                            <li><strong>Jupyter</strong> - Interactive notebooks</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3>📊 Features</h3>
+                        <ul>
+                            <li>Three ML algorithm comparison</li>
+                            <li>Real-time prediction API</li>
+                            <li>Batch prediction support</li>
+                            <li>Interactive web interface</li>
+                            <li>Model performance visualization</li>
+                            <li>Feature importance analysis</li>
+                            <li>Comprehensive error handling</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3>🎲 Input Features</h3>
+                        <ul>
+                            <li><strong>FTHG/FTAG</strong> - Full-time goals</li>
+                            <li><strong>HS/AS</strong> - Total shots</li>
+                            <li><strong>HST/AST</strong> - Shots on target</li>
+                            <li><strong>HC/AC</strong> - Corner kicks</li>
+                            <li>Additional derived features</li>
+                            <li>Team form calculations</li>
+                            <li>Home advantage metrics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Model Performance -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Model Performance</h2>
+                    <p class="card-description">Evaluation metrics and comparison</p>
+                </div>
+
+                <div class="alert alert-info">
+                    <span>ℹ️</span>
+                    <span>Model performance metrics are calculated using 5-fold cross-validation on historical Premier League data. Results may vary based on the specific dataset and time period used for training.</span>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">85%+</div>
+                        <div class="stat-label">Average Accuracy</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">3</div>
+                        <div class="stat-label">ML Algorithms</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">5-Fold</div>
+                        <div class="stat-label">Cross Validation</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">8</div>
+                        <div class="stat-label">Input Features</div>
+                    </div>
+                </div>
+
+                <h3>📈 Evaluation Metrics</h3>
+                <p>Each model is evaluated using multiple metrics to ensure comprehensive performance assessment:</p>
+                <ul>
+                    <li><strong>Accuracy:</strong> Overall correct prediction rate</li>
+                    <li><strong>Precision:</strong> Positive prediction accuracy for each class</li>
+                    <li><strong>Recall:</strong> True positive rate for each outcome</li>
+                    <li><strong>F1-Score:</strong> Harmonic mean of precision and recall</li>
+                    <li><strong>Confusion Matrix:</strong> Detailed breakdown of predictions vs actual outcomes</li>
+                </ul>
+            </div>
+
+            <!-- Data Sources -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Data Sources & Methodology</h2>
+                    <p class="card-description">Training data and preprocessing approach</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <div>
+                        <h3>📁 Data Sources</h3>
+                        <p>The system is trained on historical Premier League match data including:</p>
+                        <ul>
+                            <li>Match results and scores</li>
+                            <li>Shot statistics (total and on target)</li>
+                            <li>Corner kick counts</li>
+                            <li>Team performance metrics</li>
+                            <li>Home/away advantage factors</li>
+                        </ul>
+                        
+                        <h3>🔄 Data Preprocessing</h3>
+                        <ul>
+                            <li>Missing value imputation</li>
+                            <li>Feature standardization</li>
+                            <li>Categorical encoding</li>
+                            <li>Train/test split (80/20)</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3>⚙️ Feature Engineering</h3>
+                        <p>Advanced features are created to improve prediction accuracy:</p>
+                        <ul>
+                            <li><strong>Team Form:</strong> Recent performance over last 5 matches</li>
+                            <li><strong>Home Advantage:</strong> Historical home vs away performance</li>
+                            <li><strong>Head-to-Head:</strong> Historical matchup statistics</li>
+                            <li><strong>Goal Statistics:</strong> Scoring and conceding patterns</li>
+                            <li><strong>Rolling Averages:</strong> Moving averages of key metrics</li>
+                        </ul>
+                        
+                        <h3>🎯 Prediction Classes</h3>
+                        <ul>
+                            <li><strong>Home Win (H):</strong> Home team victory</li>
+                            <li><strong>Draw (D):</strong> Match ends in a tie</li>
+                            <li><strong>Away Win (A):</strong> Away team victory</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- API Documentation -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">API Documentation</h2>
+                    <p class="card-description">RESTful API endpoints for integration</p>
+                </div>
+
+                <div class="api-endpoints">
+                    <div class="endpoint">
+                        <h4><span class="method post">POST</span> /api/predict</h4>
+                        <p>Make a single match prediction</p>
+                        <div class="code-block">
+                            <pre>{
+  "model": "Random Forest",
+  "FTHG": 2, "FTAG": 1,
+  "HS": 15, "AS": 8,
+  "HST": 7, "AST": 3,
+  "HC": 6, "AC": 4
+}</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="endpoint">
+                        <h4><span class="method post">POST</span> /api/batch-predict</h4>
+                        <p>Make predictions for multiple matches</p>
+                        <div class="code-block">
+                            <pre>{
+  "model": "Random Forest",
+  "matches": [
+    {"FTHG": 2, "FTAG": 1, ...},
+    {"FTHG": 0, "FTAG": 3, ...}
+  ]
+}</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="endpoint">
+                        <h4><span class="method get">GET</span> /api/models</h4>
+                        <p>Get information about available models</p>
+                    </div>
+                    
+                    <div class="endpoint">
+                        <h4><span class="method get">GET</span> /api/health</h4>
+                        <p>System health check and status</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Usage Instructions -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">How to Use</h2>
+                    <p class="card-description">Step-by-step guide to making predictions</p>
+                </div>
+
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Navigate to Prediction Page</h4>
+                            <p>Click on "Predict" in the navigation menu or use the "Start Predicting" button on the home page.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Select Model</h4>
+                            <p>Choose from Random Forest, Logistic Regression, or SVM. Random Forest is recommended for highest accuracy.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Enter Match Statistics</h4>
+                            <p>Input the match statistics including goals, shots, shots on target, and corners. Use preset scenarios for quick testing.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Get Prediction</h4>
+                            <p>Click "Predict Match Outcome" to get the AI prediction with confidence scores and probability breakdown.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact & Support -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">Contact & Support</h2>
+                    <p class="card-description">Get help and provide feedback</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <div>
+                        <h3>📧 Academic Contact</h3>
+                        <p><strong>Student:</strong> Siddhartha Raj Thapa<br>
+                        <strong>Institution:</strong> London Metropolitan University</p>
+                        
+                        <h3>🔗 Quick Links</h3>
+                        <ul>
+                            <li><a href="/predict">Make a Prediction</a></li>
+                            <li><a href="/api/models">API Documentation</a></li>
+                            <li><a href="/api/health">System Status</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3>❓ Frequently Asked Questions</h3>
+                        <div class="faq">
+                            <details>
+                                <summary>How accurate are the predictions?</summary>
+                                <p>The models achieve 85%+ accuracy on test data, but real-world performance may vary based on data quality and match circumstances.</p>
+                            </details>
+                            <details>
+                                <summary>Which model should I use?</summary>
+                                <p>Random Forest generally provides the highest accuracy and includes feature importance analysis. Logistic Regression is faster and more interpretable.</p>
+                            </details>
+                            <details>
+                                <summary>Can I use the API programmatically?</summary>
+                                <p>Yes! The system provides RESTful API endpoints for single and batch predictions. See the API documentation above.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict</a>
+                <a href="/about">About</a>
+                <a href="/api/models">API</a>
+            </div>
+            <p>&copy; 2025 Premier League Match Predictor | Coursework Project</p>
+            <p>Student: Siddhartha Raj Thapa | London Metropolitan University</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <style>
+        .model-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .model-card {
+            padding: 1rem;
+            background: var(--background-light);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .model-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .api-endpoints {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .endpoint {
+            padding: 1.5rem;
+            background: var(--background-light);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-color);
+        }
+        
+        .method {
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            color: white;
+        }
+        
+        .method.post {
+            background: #10b981;
+        }
+        
+        .method.get {
+            background: #3b82f6;
+        }
+        
+        .code-block {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            margin-top: 0.5rem;
+            overflow-x: auto;
+        }
+        
+        .code-block pre {
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+        }
+        
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .step {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            width: 2.5rem;
+            height: 2.5rem;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        
+        .step-content h4 {
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        .faq details {
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: var(--background-light);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-color);
+        }
+        
+        .faq summary {
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--primary-color);
+        }
+        
+        .faq details[open] summary {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</body>
+</html>

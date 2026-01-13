@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Prediction - Premier League Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Premier League Predictor</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/predict" class="active">Predict</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="card">
+                <div class="card-header">
+                    <h1 class="card-title">Match Prediction</h1>
+                    <p class="card-description">Enter match statistics to predict the outcome using AI</p>
+                </div>
+
+                <!-- Model Selection -->
+                <div class="model-selector">
+                    <div class="model-option active" data-model="Random Forest">
+                        <div class="model-name">Random Forest</div>
+                        <div class="model-description">Highest accuracy with feature importance</div>
+                    </div>
+                    <div class="model-option" data-model="Logistic Regression">
+                        <div class="model-name">Logistic Regression</div>
+                        <div class="model-description">Fast and interpretable results</div>
+                    </div>
+                    <div class="model-option" data-model="SVM">
+                        <div class="model-name">Support Vector Machine</div>
+                        <div class="model-description">Complex decision boundaries</div>
+                    </div>
+                </div>
+
+                <!-- Preset Scenarios -->
+                <div class="preset-buttons">
+                    <button class="preset-btn" data-preset="homeWin">🏠 Home Win Scenario</button>
+                    <button class="preset-btn" data-preset="balanced">⚖️ Balanced Match</button>
+                    <button class="preset-btn" data-preset="awayWin">✈️ Away Win Scenario</button>
+                    <button class="preset-btn" data-preset="highScoring">🎯 High Scoring</button>
+                    <button class="preset-btn" data-preset="defensive">🛡️ Defensive Battle</button>
+                </div>
+
+                <form id="predictionForm">
+                    <!-- Hidden input to store selected model -->
+                    <input type="hidden" id="selectedModel" name="model" value="Random Forest">
+
+                    <h3 style="margin: 2rem 0 1rem 0; color: var(--primary-color);">Team Information</h3>
+
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label for="Team1" class="form-label">Home Team:</label>
+                            <select id="Team1" name="Team1" class="form-select" required>
+                                <option value="Arsenal">Arsenal</option>
+                                <option value="Chelsea">Chelsea</option>
+                                <option value="Liverpool">Liverpool</option>
+                                <option value="Man City">Manchester City</option>
+                                <option value="Man United">Manchester United</option>
+                                <option value="Tottenham">Tottenham</option>
+                                <option value="Newcastle">Newcastle</option>
+                                <option value="Brighton">Brighton</option>
+                                <option value="Aston Villa">Aston Villa</option>
+                                <option value="West Ham">West Ham</option>
+                                <option value="Crystal Palace">Crystal Palace</option>
+                                <option value="Fulham">Fulham</option>
+                                <option value="Brentford">Brentford</option>
+                                <option value="Wolves">Wolves</option>
+                                <option value="Everton">Everton</option>
+                                <option value="Nottm Forest">Nottingham Forest</option>
+                                <option value="Bournemouth">Bournemouth</option>
+                                <option value="Luton">Luton Town</option>
+                                <option value="Burnley">Burnley</option>
+                                <option value="Sheffield Utd">Sheffield United</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="Team2" class="form-label">Away Team:</label>
+                            <select id="Team2" name="Team2" class="form-select" required>
+                                <option value="Arsenal">Arsenal</option>
+                                <option value="Chelsea">Chelsea</option>
+                                <option value="Liverpool">Liverpool</option>
+                                <option value="Man City">Manchester City</option>
+                                <option value="Man United">Manchester United</option>
+                                <option value="Tottenham">Tottenham</option>
+                                <option value="Newcastle">Newcastle</option>
+                                <option value="Brighton">Brighton</option>
+                                <option value="Aston Villa">Aston Villa</option>
+                                <option value="West Ham">West Ham</option>
+                                <option value="Crystal Palace">Crystal Palace</option>
+                                <option value="Fulham">Fulham</option>
+                                <option value="Brentford">Brentford</option>
+                                <option value="Wolves">Wolves</option>
+                                <option value="Everton">Everton</option>
+                                <option value="Nottm Forest">Nottingham Forest</option>
+                                <option value="Bournemouth">Bournemouth</option>
+                                <option value="Luton">Luton Town</option>
+                                <option value="Burnley">Burnley</option>
+                                <option value="Sheffield Utd">Sheffield United</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="Round" class="form-label">Match Round:</label>
+                            <input type="number" id="Round" name="Round" class="form-input" min="1" max="38" step="1" value="20" required>
+                        </div>
+                    </div>
+
+                    <h3 style="margin: 2rem 0 1rem 0; color: var(--primary-color);">Match Statistics</h3>
+
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label for="FTHG" class="form-label">Home Goals (FTHG):</label>
+                            <input type="number" id="FTHG" name="FTHG" class="form-input" min="0" max="10" step="1" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="FTAG" class="form-label">Away Goals (FTAG):</label>
+                            <input type="number" id="FTAG" name="FTAG" class="form-input" min="0" max="10" step="1" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Shots" class="form-label">Home Shots:</label>
+                            <input type="number" id="Home_Shots" name="Home_Shots" class="form-input" min="0" max="30" step="1" value="12" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Shots" class="form-label">Away Shots:</label>
+                            <input type="number" id="Away_Shots" name="Away_Shots" class="form-input" min="0" max="30" step="1" value="12" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Shots_On_Target" class="form-label">Home Shots on Target:</label>
+                            <input type="number" id="Home_Shots_On_Target" name="Home_Shots_On_Target" class="form-input" min="0" max="20" step="1" value="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Shots_On_Target" class="form-label">Away Shots on Target:</label>
+                            <input type="number" id="Away_Shots_On_Target" name="Away_Shots_On_Target" class="form-input" min="0" max="20" step="1" value="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Possession" class="form-label">Home Possession (%):</label>
+                            <input type="number" id="Home_Possession" name="Home_Possession" class="form-input" min="0" max="100" step="1" value="50" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Possession" class="form-label">Away Possession (%):</label>
+                            <input type="number" id="Away_Possession" name="Away_Possession" class="form-input" min="0" max="100" step="1" value="50" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Fouls" class="form-label">Home Fouls:</label>
+                            <input type="number" id="Home_Fouls" name="Home_Fouls" class="form-input" min="0" max="25" step="1" value="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Fouls" class="form-label">Away Fouls:</label>
+                            <input type="number" id="Away_Fouls" name="Away_Fouls" class="form-input" min="0" max="25" step="1" value="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Corners" class="form-label">Home Corners:</label>
+                            <input type="number" id="Home_Corners" name="Home_Corners" class="form-input" min="0" max="15" step="1" value="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Corners" class="form-label">Away Corners:</label>
+                            <input type="number" id="Away_Corners" name="Away_Corners" class="form-input" min="0" max="15" step="1" value="5" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Yellow_Cards" class="form-label">Home Yellow Cards:</label>
+                            <input type="number" id="Home_Yellow_Cards" name="Home_Yellow_Cards" class="form-input" min="0" max="10" step="1" value="2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Yellow_Cards" class="form-label">Away Yellow Cards:</label>
+                            <input type="number" id="Away_Yellow_Cards" name="Away_Yellow_Cards" class="form-input" min="0" max="10" step="1" value="2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Home_Red_Cards" class="form-label">Home Red Cards:</label>
+                            <input type="number" id="Home_Red_Cards" name="Home_Red_Cards" class="form-input" min="0" max="5" step="1" value="0" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="Away_Red_Cards" class="form-label">Away Red Cards:</label>
+                            <input type="number" id="Away_Red_Cards" name="Away_Red_Cards" class="form-input" min="0" max="5" step="1" value="0" required>
+                        </div>
+                    </div>
+
+                    <div class="loading" id="loading">
+                        <p>🔄 Making prediction...</p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Predict Match Outcome</button>
+                </form>
+            </div>
+
+            <!-- Results Card -->
+            <div class="result-card" id="resultCard">
+                <h2 style="text-align: center; margin-bottom: 1rem;">🎯 Prediction Result</h2>
+                <div class="prediction-result" id="predictionResult"></div>
+                
+                <div class="confidence-display">
+                    <p>Model: <strong><span id="usedModel"></span></strong></p>
+                    <p>Confidence: <strong><span id="confidence"></span></strong></p>
+                </div>
+                
+                <div class="probabilities">
+                    <div class="prob-item">
+                        <div class="prob-value" id="homeWinProb">0%</div>
+                        <div class="prob-label">Home Win</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="home-progress"></div>
+                        </div>
+                    </div>
+                    <div class="prob-item">
+                        <div class="prob-value" id="drawProb">0%</div>
+                        <div class="prob-label">Draw</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="draw-progress"></div>
+                        </div>
+                    </div>
+                    <div class="prob-item">
+                        <div class="prob-value" id="awayWinProb">0%</div>
+                        <div class="prob-label">Away Win</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="away-progress"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Importance (for Random Forest) -->
+                <div class="feature-importance" id="featureImportance" style="display: none;">
+                    <h4>Feature Importance</h4>
+                </div>
+            </div>
+
+            <!-- Prediction History -->
+            <div class="card" id="predictionHistory" style="display: none;">
+                <h3>Recent Predictions</h3>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/predict">Predict</a>
+                <a href="/about">About</a>
+                <a href="/api/models">API</a>
+            </div>
+            <p>&copy; 2025 Premier League Match Predictor | Coursework Project</p>
+            <p>Student: Siddhartha Raj Thapa | London Metropolitan University</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
